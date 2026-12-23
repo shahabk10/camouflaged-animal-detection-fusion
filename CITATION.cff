@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the manuscript below."
+title: "Weighted Late Fusion of a CNN-Transformer Network and a Gradient-Aware Network for Camouflaged Animal Detection in Disaster Zones"
+type: software
+authors:
+  - family-names: Khattak
+    given-names: Shahab Ullah
+  - family-names: Shah
+    given-names: Syed Zulnoorain Hussain
+  - family-names: Awan
+    given-names: Zain Ali
+  - family-names: Shahid
+    given-names: Sayam
+year: 2026

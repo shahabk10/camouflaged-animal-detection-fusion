@@ -1,0 +1,8 @@
+checkpoints/
+data/
+CTF-Net/
+DGNet/
+stubs/
+__pycache__/
+*.pth
+*.zip
