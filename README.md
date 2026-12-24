@@ -6,13 +6,17 @@ Floods, earthquakes and wildfires leave animals concealed in debris, damaged veg
 
 ## Authors
 
-1. **Shahab Ullah Khattak** — corresponding author
-2. Syed Zulnoorain Hussain Shah
-3. Zain Ali Awan
-4. Sayam Shahid
+1. **Shahab Ullah Khattak** — corresponding author — shahabkhattak0000@gmail.com
+2. Syed Zulnoorain Hussain Shah — zulnoorainshah777@gmail.com
+3. Zain Ali Awan — Malikzainaliawan4@gmail.com
+4. Sayam Shahid — Sayamramay@gmail.com
 
 Department of Computer Science, MY University, Islamabad, Pakistan.
 Supervisor acknowledgement: Mr. Zafar Iqbal.
+
+## Contact
+
+Questions about this work are welcome. Please contact the corresponding author first; if he is unavailable, any co-author above can respond.
 
 ## Method
 
