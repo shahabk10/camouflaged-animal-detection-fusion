@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="380" y="36" text-anchor="middle" font-family="Segoe UI, Arial" font-size="20" font-weight="bold">COD10K Test (n=2,026) — F1 and IoU</text>
+<rect x="110" y="127.36000000000001" width="70" height="232.64" fill="#0161CD"/>
+<rect x="190" y="160.64" width="70" height="199.36" fill="#2da44e"/>
+<text x="145" y="117.36000000000001" text-anchor="middle" font-family="Arial" font-size="15">0.727</text>
+<text x="225" y="150.64" text-anchor="middle" font-family="Arial" font-size="15">0.623</text>
+<text x="185" y="390" text-anchor="middle" font-family="Arial" font-size="16">DGNet</text>
+<rect x="330" y="130.56" width="70" height="229.44" fill="#0161CD"/>
+<rect x="410" y="161.92000000000002" width="70" height="198.07999999999998" fill="#2da44e"/>
+<text x="365" y="120.56" text-anchor="middle" font-family="Arial" font-size="15">0.717</text>
+<text x="445" y="151.92000000000002" text-anchor="middle" font-family="Arial" font-size="15">0.619</text>
+<text x="405" y="390" text-anchor="middle" font-family="Arial" font-size="16">CTF-Net</text>
+<rect x="550" y="120.0" width="70" height="240.0" fill="#0161CD"/>
+<rect x="630" y="151.68" width="70" height="208.32" fill="#2da44e"/>
+<text x="585" y="110.0" text-anchor="middle" font-family="Arial" font-size="15">0.750</text>
+<text x="665" y="141.68" text-anchor="middle" font-family="Arial" font-size="15">0.651</text>
+<text x="625" y="390" text-anchor="middle" font-family="Arial" font-size="16">Fusion 0.5+0.5</text>
+<rect x="280" y="55" width="16" height="16" fill="#0161CD"/><text x="302" y="68" font-family="Arial" font-size="15">F1</text>
+<rect x="350" y="55" width="16" height="16" fill="#2da44e"/><text x="372" y="68" font-family="Arial" font-size="15">IoU</text>
+<line x1="70" y1="360" x2="720" y2="360" stroke="#333" stroke-width="2"/></svg>

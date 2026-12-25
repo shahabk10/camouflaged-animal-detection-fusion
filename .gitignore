@@ -1,8 +1,22 @@
+# Model weights and datasets are never distributed in this repo
 checkpoints/
 data/
+*.pth
+*.pt
+*.zip
+
+# Upstream model code (clone separately, see docs/reproducing.md)
 CTF-Net/
 DGNet/
 stubs/
+
+# Manuscript stays out of the public repo during double-blind review
+paper*.pdf
+paper*.docx
+manuscript/
+
 __pycache__/
-*.pth
-*.zip
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store

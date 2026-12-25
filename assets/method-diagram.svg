@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300">
+<rect width="960" height="300" fill="#0b1220"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#ffffff" text-anchor="middle">
+<text x="480" y="40" font-size="22" font-weight="bold">Weighted Late Fusion — CTF-Net + DGNet</text>
+<rect x="30" y="115" width="160" height="70" rx="10" fill="#0161CD"/><text x="110" y="145" font-size="17">RGB Image</text><text x="110" y="168" font-size="13">352 x 352</text>
+<rect x="280" y="60" width="200" height="60" rx="10" fill="#1f6feb"/><text x="380" y="86" font-size="17">CTF-Net</text><text x="380" y="108" font-size="13">semantic / context</text>
+<rect x="280" y="180" width="200" height="60" rx="10" fill="#238636"/><text x="380" y="206" font-size="17">DGNet</text><text x="380" y="228" font-size="13">gradient / boundary</text>
+<rect x="570" y="115" width="180" height="70" rx="10" fill="#8957e5"/><text x="660" y="145" font-size="17">Fusion</text><text x="660" y="168" font-size="14">0.5 P_CTF + 0.5 P_DG</text>
+<rect x="810" y="115" width="130" height="70" rx="10" fill="#d29922"/><text x="875" y="145" font-size="17">Mask</text><text x="875" y="168" font-size="13">thr 0.45</text>
+<g stroke="#ffffff" stroke-width="3" fill="none"><path d="M190 135 L275 95M190 165 L275 205M480 90 L565 135M480 210 L565 165M750 150h55"/></g>
+</g></svg>

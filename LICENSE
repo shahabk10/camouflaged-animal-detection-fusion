@@ -1,0 +1,10 @@
+Copyright (c) 2026 Shahab Ullah Khattak, Syed Zulnoorain Hussain Shah,
+Zain Ali Awan and Sayam Shahid. All rights reserved.
+
+No licence is granted to use, copy, modify or distribute this code or the
+accompanying results without prior written permission from the authors,
+while the associated manuscript is under journal peer review.
+
+Third-party components keep their own licences:
+- CTF-Net and DGNet model code (not distributed in this repository)
+- The COD10K dataset (not distributed in this repository)
